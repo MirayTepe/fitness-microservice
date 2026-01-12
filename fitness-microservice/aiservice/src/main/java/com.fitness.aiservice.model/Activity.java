@@ -1,4 +1,4 @@
-package com.fitness.activityservice.model;
+package com.fitness.aiservice.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -12,26 +12,16 @@ import org.springframework.data.mongodb.core.mapping.Field;
 
 import java.time.LocalDateTime;
 import java.util.Map;
-@Document(collection = "activities")
+
 @Data
-@Builder
-@AllArgsConstructor
-@NoArgsConstructor
 public class Activity {
-    @Id
     private String id;
     private String userId;
-    private ActivityType type;
+    private String type;
     private Integer duration;
     private Integer caloriesBurned;
     private LocalDateTime startTime;
-
-    @Field("metrics")
     private Map<String, Object> additionalMetrics;
-
-    @CreatedDate
     private LocalDateTime createdAt;
-
-    @LastModifiedDate
     private LocalDateTime updatedAt;
 }
