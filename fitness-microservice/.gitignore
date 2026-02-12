@@ -6,3 +6,8 @@
 .DS_Store
 node_modules
 .env
+venv/
+out/
+node_modules/
+*.log
+fitness-microservice - Kopya/
