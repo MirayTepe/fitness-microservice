@@ -1,8 +1,6 @@
 server:
   port: 8082
 spring:
-  application:
-    name: activity-service
   data:
     mongodb:
       uri: mongodb+srv://tepe16028_db_user:PLOLgyEy7n3PUlzw@cluster0.auskklt.mongodb.net/fitnessactivity?retryWrites=true&w=majority&appName=Cluster0
@@ -22,6 +20,8 @@ rabbitmq:
     key: activity.tracking
 
 eureka:
+  instance:
+    prefer-ip-address: true
   client:
     service-url:
       defaultZone: http://localhost:8761/eureka/

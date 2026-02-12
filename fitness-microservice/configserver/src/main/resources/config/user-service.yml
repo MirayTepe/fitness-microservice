@@ -2,16 +2,11 @@ server:
   port: 8081
 
 spring:
-
   datasource:
-    url: jdbc:postgresql://aws-1-eu-west-1.pooler.supabase.com:6543/postgres
-    username: postgres.ikcvvimzhmhphtnumiot
+    url: jdbc:postgresql://aws-1-ap-south-1.pooler.supabase.com:6543/postgres?preferQueryMode=simple&prepareThreshold=0
+    username: postgres.palowlpwrwwdimkokuxy
     password: zpn3#y$6.@iDNMN
 
-  jpa:
-    hibernate:
-      ddl-auto: update
-    database-platform: org.hibernate.dialect.PostgreSQLDialect
 
 eureka:
   instance:
