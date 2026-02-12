@@ -60,7 +60,7 @@ Servisler arası iletişim:
 # 🛠️ Kullanılan Teknolojiler
 
 ## Backend
-- Java 17+
+- Java 21
 - Spring Boot 3
 - Spring Cloud (Gateway, Eureka, Config Server, OpenFeign)
 - Spring Security & OAuth2
